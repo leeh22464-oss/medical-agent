@@ -1,0 +1,93 @@
+"""Pydantic Schemas"""
+
+from app.schemas.auth import (
+    UserCreate,
+    UserLogin,
+    UserResponse,
+    TokenResponse,
+    UserUpdate,
+)
+from app.schemas.health import (
+    HealthProfileBase,
+    HealthProfileCreate,
+    HealthProfileUpdate,
+    HealthProfileResponse,
+    HealthProfileWithDetails,
+    AllergyBase,
+    AllergyCreate,
+    AllergyResponse,
+    ChronicDiseaseBase,
+    ChronicDiseaseCreate,
+    ChronicDiseaseResponse,
+    MedicationBase,
+    MedicationCreate,
+    MedicationResponse,
+)
+from app.schemas.chat import (
+    MessageBase,
+    MessageCreate,
+    MessageResponse,
+    ConversationBase,
+    ConversationCreate,
+    ConversationResponse,
+    ConversationDetailResponse,
+    ChatRequest,
+    ChatResponse,
+    ChatStreamChunk,
+)
+from app.schemas.knowledge import (
+    KnowledgeBase,
+    KnowledgeCreate,
+    KnowledgeResponse,
+    KnowledgeSearch,
+    KnowledgeSearchResult,
+    HealthReportBase,
+    HealthReportCreate,
+    HealthReportResponse,
+    HealthReportUpload,
+)
+
+__all__ = [
+    # Auth
+    "UserCreate",
+    "UserLogin",
+    "UserResponse",
+    "TokenResponse",
+    "UserUpdate",
+    # Health
+    "HealthProfileBase",
+    "HealthProfileCreate",
+    "HealthProfileUpdate",
+    "HealthProfileResponse",
+    "HealthProfileWithDetails",
+    "AllergyBase",
+    "AllergyCreate",
+    "AllergyResponse",
+    "ChronicDiseaseBase",
+    "ChronicDiseaseCreate",
+    "ChronicDiseaseResponse",
+    "MedicationBase",
+    "MedicationCreate",
+    "MedicationResponse",
+    # Chat
+    "MessageBase",
+    "MessageCreate",
+    "MessageResponse",
+    "ConversationBase",
+    "ConversationCreate",
+    "ConversationResponse",
+    "ConversationDetailResponse",
+    "ChatRequest",
+    "ChatResponse",
+    "ChatStreamChunk",
+    # Knowledge
+    "KnowledgeBase",
+    "KnowledgeCreate",
+    "KnowledgeResponse",
+    "KnowledgeSearch",
+    "KnowledgeSearchResult",
+    "HealthReportBase",
+    "HealthReportCreate",
+    "HealthReportResponse",
+    "HealthReportUpload",
+]

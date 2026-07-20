@@ -1,0 +1,43 @@
+# FastAPI and web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+aiofiles==24.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.35
+asyncpg==0.29.0
+alembic==1.13.3
+
+# Redis
+redis==5.0.8
+aioredis==2.0.1
+
+# Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.0
+
+# LLM and AI
+openai==1.45.0
+langchain==0.2.16
+langchain-community==0.2.16
+
+# Vector database
+chromadb==0.5.15
+chromadb-hnsw==0.1.0
+
+# Configuration
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# Utilities
+httpx==0.27.2
+tenacity==9.0.0
+tiktoken==0.7.0
+
+# Development
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-cov==5.0.0
